@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kizu.biz.id/sitemap.xml
+Sitemap: https://karsa-moto-gear-alpha.vercel.app/sitemap.xml
